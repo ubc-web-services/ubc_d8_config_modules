@@ -20,3 +20,9 @@ entity.content_item_entity.delete_form:
   base_route:  entity.content_item_entity.canonical
   title: Delete
   weight: 10
+
+entity.content_item_entity_type.edit_form:
+  route_name: entity.content_item_entity_type.edit_form
+  base_route: entity.content_item_entity_type.edit_form
+  title: Edit
+  weight: 0
